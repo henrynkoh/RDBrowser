@@ -1,6 +1,6 @@
 # Rightly Dividing the Word of Truth
 
-Visual guide, with the manual, tutorial, quick start, and paste-ready posts: [henrynkoh.github.io/RDBrowser](https://henrynkoh.github.io/RDBrowser/)
+Visual guide, built with Next.js and TypeScript, with the manual, tutorial, quick start, and paste-ready posts: [henrynkoh.github.io/RDBrowser](https://henrynkoh.github.io/RDBrowser/)
 
 Local desk for the King James study at [@rightlydividingkjv](https://www.youtube.com/@rightlydividingkjv). The left page is a human browser. The right page is an agent swarm that sets one passage into a long lesson, a short, a blog, an SNS set, a media kit, and a newsletter.
 

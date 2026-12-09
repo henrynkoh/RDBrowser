@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/* Buttons are pills. Panels are 16px. One magenta accent. */
+:root {
+  --paper: #eef2f6;
+  --ink: #172033;
+  --muted: #314056;
+  --accent: #c2176a;
+  --accent-ink: #ffffff;
+  --line: rgba(23, 32, 51, 0.14);
+  --wash: #e3eaf3;
+  --surface: #ffffff;
+  --deep: #8e124e;
+  --deep-ink: #ffffff;
+  --shadow: 0 16px 40px rgba(23, 32, 51, 0.08);
+}
+
+html[data-theme="dark"] {
+  --paper: #12161e;
+  --ink: #f4f7fb;
+  --muted: #c5d0df;
+  --accent: #e23a86;
+  --accent-ink: #1a0a12;
+  --line: rgba(244, 247, 251, 0.14);
+  --wash: #1b2230;
+  --surface: #1a2030;
+  --deep: #9d1858;
+  --deep-ink: #fff7fb;
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-line: var(--line);
+  --color-wash: var(--wash);
+  --color-surface: var(--surface);
+  --color-deep: var(--deep);
+  --color-deep-ink: var(--deep-ink);
+  --font-sans: var(--font-outfit), "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-serif: var(--font-fraunces), "Apple SD Gothic Neo", serif;
+  --font-mono: var(--font-plex), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+section[id] {
+  scroll-margin-top: 1rem;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.rail-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
+}
+
+@keyframes float-mark {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.logo-float {
+  animation: float-mark 4.8s ease-in-out infinite;
+}
+
+@media (max-width: 767px) {
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .logo-float {
+    animation: none;
+  }
+}
