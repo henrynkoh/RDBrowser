@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rightly Dividing the Word of Truth</title>
+    <meta
+      name="description"
+      content="Quick start, manual, tutorial, and ready-to-paste posts for the King James study at @rightlydividingkjv. KJV, then the 흠정역, from www.keepbible.com."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="guide.css" />
+    <link rel="icon" href="rd-logo.png" />
+  </head>
+  <body>
+    <a class="skip" href="#start">Skip to the guide</a>
+    <header class="topbar">
+      <strong>Rightly Dividing</strong>
+      <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="guide-nav">Sections</button>
+    </header>
+    <div class="scrim" hidden></div>
+    <nav class="rail" id="guide-nav" aria-label="Guide sections">
+      <a class="brand" href="#start">
+        <img src="rd-logo.png" alt="RD" width="48" height="48" />
+        <span>
+          <strong>Rightly Dividing</strong>
+          <small>@rightlydividingkjv</small>
+        </span>
+      </a>
+      <label class="finder">
+        Find a section
+        <input id="finder" type="search" placeholder="Facebook, vault, install" />
+      </label>
+      <p class="hint">The list narrows as you type.</p>
+      <p class="empty-find" id="finder-empty" hidden>No section matches.</p>
+      <div class="rail-scroll">
+        <a href="#start">Start</a>
+        <a href="#passage">The verse</a>
+        <a href="#features">What is here</a>
+        <a href="#quickstart">Quick start</a>
+        <a href="#manual">Manual</a>
+        <a href="#tutorial">Tutorial</a>
+        <p class="group-label">Posts you can paste</p>
+        <a href="#facebook">Facebook</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#threads">Threads</a>
+        <a href="#blogger">Blogger</a>
+        <a href="#naver">Naver blog</a>
+        <a href="#tistory">Tistory</a>
+        <a href="#wordpress">WordPress</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#email">Email</a>
+        <a href="#hubs">Study hubs</a>
+      </div>
+      <button type="button" class="theme" id="theme">Dark page</button>
+    </nav>
+
+    <main class="sheet">
+      <section class="hero" id="start">
+        <div>
+          <p class="kicker">King James study</p>
+          <h1>Rightly Dividing the Word of Truth</h1>
+          <p class="lede">Verse-by-verse King James lessons, with the 흠정역 on every line.</p>
+          <div class="actions">
+            <a class="primary" href="#quickstart">Quick start</a>
+            <a class="secondary" href="https://www.youtube.com/@rightlydividingkjv">Watch on YouTube</a>
+          </div>
+        </div>
+        <div class="mark-panel">
+          <img src="rd-logo.png" alt="Magenta circle with the letters RD" width="220" height="220" />
+        </div>
+      </section>
+
+      <section class="band" id="passage">
+        <p>“Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.”</p>
+        <p class="ko">흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+        <p class="cite">2 Timothy 2:15. <a href="https://www.keepbible.com/Bible/Book?r_bn=kjv&book=55&cn=2&r_bn2=hkjv">www.keepbible.com</a></p>
+      </section>
+
+      <section class="block" id="features">
+        <h2>One desk, two sides</h2>
+        <p class="intro">The left page is yours. The right page sets the lesson into the formats you publish by hand.</p>
+        <div class="bento">
+          <article class="cell span">
+            <h2>Your browser</h2>
+            <p>Study, notes, the web, and drafts stay on the left. The address bar takes rd://2timothy/2/15 or a plain https link.</p>
+          </article>
+          <article class="cell deep-cell">
+            <h2>The swarm</h2>
+            <p>Nine lanes turn the open passage into a long lesson, a short, a blog, an SNS set, a media kit, and a letter.</p>
+          </article>
+          <article class="cell">
+            <h2>A sealed vault</h2>
+            <p>Channel secrets stay in this browser. A draft never receives the secret value.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="quickstart">
+        <h2>Quick start</h2>
+        <p class="intro">Clone the desk, install, and open it on this computer. Nothing is posted.</p>
+        <div class="split">
+          <div class="verbs">
+            <article>
+              <h3>Install</h3>
+              <p>Node.js 22 or newer. Then install the packages in the repo.</p>
+            </article>
+            <article>
+              <h3>Start</h3>
+              <p>Run the tests, then start the local desk.</p>
+            </article>
+            <article>
+              <h3>Open a passage</h3>
+              <p>Go to http://127.0.0.1:5173 and read 2 Timothy 2:15.</p>
+            </article>
+          </div>
+          <div>
+            <div class="prehead">
+              <strong>Commands</strong>
+              <button type="button" class="copy" data-copy="#commands" data-label="Copy commands">Copy commands</button>
+            </div>
+            <pre id="commands">git clone https://github.com/henrynkoh/RDBrowser.git
+cd RDBrowser
+npm install
+npm test
+npm run dev</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="manual">
+        <h2>Manual</h2>
+        <p class="intro">What each control does. The same text is in MANUAL.md.</p>
+        <details open>
+          <summary>Left page</summary>
+          <ul>
+            <li>Study shows the KJV line, then the 흠정역 한글성경전서. The only Bible link is www.keepbible.com.</li>
+            <li>Notes stay on this device. Passwords do not belong in notes.</li>
+            <li>Web loads an https page in a sandboxed frame. Agents have no address bar.</li>
+            <li>Drafts holds the text the swarm has set. Publish still waits for you.</li>
+          </ul>
+        </details>
+        <details open>
+          <summary>Projects</summary>
+          <ul>
+            <li>The Workman opens 2 Timothy 2:14-15.</li>
+            <li>All Scripture opens 2 Timothy 3:16-17.</li>
+            <li>The Mystery opens Ephesians 3:1-9.</li>
+            <li>The Foundation opens 1 Corinthians 3:10.</li>
+          </ul>
+        </details>
+        <details open>
+          <summary>Divide, ask, and the swarm</summary>
+          <p>Divide this passage starts a job. The right side advances on its own. Ask on this passage steers the swarm. Cmd or Ctrl+E focuses that field. Do not type a password there.</p>
+        </details>
+        <details open>
+          <summary>Vault and handoff</summary>
+          <p>Keys opens the vault. The passphrase is not stored, and the desk cannot recover it. Seal a channel slot, then hand that format back. The keeper stops until the slot exists. The secret is not copied into the draft.</p>
+        </details>
+        <details open>
+          <summary>What the desk will not do</summary>
+          <p>It does not post to YouTube or social networks. It does not read passwords from another browser. If Ego lite is on this Mac, the web tab can open the human URL in a separate task space, and the vault is not sent with that request.</p>
+        </details>
+      </section>
+
+      <section class="block" id="tutorial">
+        <h2>Tutorial</h2>
+        <p class="intro">One lesson, from the verse to a draft you approve. The same walk is in TUTORIAL.md.</p>
+        <div class="walk">
+          <article>
+            <h3>Open 2 Timothy 2:15</h3>
+            <p>After the quick start, stay on Study. The address reads rd://2timothy/2/15. Read the KJV line, then the 흠정역 line under it.</p>
+          </article>
+          <article>
+            <h3>Divide the passage</h3>
+            <p>Press Divide this passage. The right side starts setting a long lesson, a short, a blog, an SNS set, a media kit, and a letter.</p>
+          </article>
+          <article>
+            <h3>Read the draft</h3>
+            <p>Open Drafts and press Read draft. The text quotes the KJV, then the 흠정역, and cites www.keepbible.com. It says it was not posted.</p>
+          </article>
+          <article>
+            <h3>Seal one channel</h3>
+            <p>Press Keys. Create a passphrase of at least 8 characters. Save a YouTube slot with a label such as Studio. The value stays in the vault.</p>
+          </article>
+          <article>
+            <h3>Hand it back</h3>
+            <p>Hand back becomes available for YouTube after the slot is sealed. Press it. The draft gains a line that the secret was not read.</p>
+          </article>
+          <article>
+            <h3>Visit a hub</h3>
+            <p>Use a study hub link below, or type an https address and press Go. The page loads on the left. The swarm still has no address bar.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="facebook">
+        <h2>Facebook</h2>
+        <p class="intro">Paste this as a page post. A longer copy lives in ads/facebook.md.</p>
+        <div class="body" id="copy-facebook">
+          <p>Study to shew thyself approved unto God.</p>
+          <p>KJV. “Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.”</p>
+          <p>흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+          <p>www.keepbible.com</p>
+          <p>344 King James lessons. Law and Grace stay divided. A new lesson each day.</p>
+          <p>Watch: https://www.youtube.com/@rightlydividingkjv</p>
+          <p>#KJVBible #RightlyDividing #BibleStudy #KingJamesVersion</p>
+        </div>
+        <button type="button" class="copy" data-copy="#copy-facebook" data-label="Copy Facebook">Copy Facebook</button>
+      </section>
+
+      <section class="block" id="instagram">
+        <h2>Instagram</h2>
+        <div class="body narrow" id="copy-instagram">
+          <p>Rightly dividing the word of truth.</p>
+          <p>KJV. Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.</p>
+          <p>흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+          <p>2 Timothy 2:15. www.keepbible.com</p>
+          <p>New lessons daily. Link in bio: https://www.youtube.com/@rightlydividingkjv</p>
+          <p>#KJVBible #RightlyDividing #BibleStudy #KingJamesVersion</p>
+        </div>
+        <p class="intro">Image alt: Magenta RD mark for Rightly Dividing the Word of Truth.</p>
+        <button type="button" class="copy" data-copy="#copy-instagram" data-label="Copy Instagram">Copy Instagram</button>
+      </section>
+
+      <section class="block" id="threads">
+        <h2>Threads</h2>
+        <div class="body" id="copy-threads">
+          <p>Study to shew thyself approved unto God.</p>
+          <p>2 Timothy 2:15 KJV, then the 흠정역, both from www.keepbible.com.</p>
+          <p>344 lessons. New ones daily. https://www.youtube.com/@rightlydividingkjv</p>
+          <p>#KJVBible #RightlyDividing</p>
+        </div>
+        <button type="button" class="copy" data-copy="#copy-threads" data-label="Copy Threads">Copy Threads</button>
+      </section>
+
+      <section class="block" id="blogger">
+        <h2>Blogger</h2>
+        <div class="body" id="copy-blogger">
+          <p>Title: Study to shew thyself approved unto God</p>
+          <p>Rightly Dividing the Word of Truth is a verse-by-verse exposition of the King James Bible. Each quoted line is the KJV, then the 흠정역 한글성경전서, and the only Bible source is www.keepbible.com.</p>
+          <p>2 Timothy 2:15 KJV. Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.</p>
+          <p>흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+          <p>You will find 344 lessons, Law set beside Grace, and daily study for new believers and seasoned students. Paul’s epistles, the Gospels, and the Psalms are in the set.</p>
+          <p>2 Timothy 3:16 KJV. All scripture [is] given by inspiration of God, and [is] profitable for doctrine, for reproof, for correction, for instruction in righteousness:</p>
+          <p>Watch: https://www.youtube.com/@rightlydividingkjv</p>
+          <p>Blog: https://rightlydividingkjv.blogspot.com/</p>
+          <p>#KJVBible #RightlyDividing #BibleStudy #KingJamesVersion</p>
+        </div>
+        <button type="button" class="copy" data-copy="#copy-blogger" data-label="Copy Blogger">Copy Blogger</button>
+      </section>
+
+      <section class="block" id="naver">
+        <h2>Naver blog</h2>
+        <div class="pair">
+          <article>
+            <div class="body" id="copy-naver">
+              <p>제목: 진리의 말씀을 바르게 나누는 킹제임스 강해</p>
+              <p>Rightly Dividing the Word of Truth는 킹제임스 성경을 구절마다 강해합니다. 성경 인용은 www.keepbible.com의 KJV 다음에 흠정역 한글성경전서만 둡니다.</p>
+              <p>디모데후서 2:15 KJV. Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.</p>
+              <p>흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+              <p>말씀 전체를 아우르는 344과. 율법과 은혜, 새 신자와 오래된 학생을 위한 매일 강의. 바울 서신, 복음서, 시편을 깊게 읽습니다.</p>
+              <p>유튜브: https://www.youtube.com/@rightlydividingkjv</p>
+              <p>학습 허브: https://henrynkoh.github.io/rightlydividingkjv/index.html</p>
+            </div>
+            <button type="button" class="copy" data-copy="#copy-naver" data-label="Copy Naver">Copy Naver</button>
+          </article>
+          <article id="tistory">
+            <h2>Tistory</h2>
+            <div class="body" id="copy-tistory">
+              <p>제목: 오늘 한 구절, 바르게 나누어 읽기</p>
+              <p>매일 새 강의가 올라옵니다. 먼저 KJV를 읽고, 바로 아래에 흠정역 한글성경전서를 읽습니다. 둘 다 www.keepbible.com에서만 가져옵니다.</p>
+              <p>디모데후서 2:15. Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.</p>
+              <p>너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+              <p>사명: 하나님께서 킹제임스 성경에 보존하신 말씀을 바르게 나누도록 각 신자를 세웁니다.</p>
+              <p>구독: https://www.youtube.com/@rightlydividingkjv</p>
+              <p>노트: https://henrynkoh.github.io/rd/</p>
+            </div>
+            <button type="button" class="copy" data-copy="#copy-tistory" data-label="Copy Tistory">Copy Tistory</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="wordpress">
+        <h2>WordPress</h2>
+        <div class="body" id="copy-wordpress">
+          <p>Title: Rightly Dividing the Word of Truth</p>
+          <p>Welcome. This is a verse-by-verse exposition of the King James Bible.</p>
+          <p>344 KJV lessons span the whole Word. Doctrine is rightly divided: Law and Grace, letter and spirit. The lessons serve a new believer and a seasoned student. Paul, the Gospels, and the Psalms are studied in the open text.</p>
+          <p>2 Timothy 2:15 KJV. Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.</p>
+          <p>흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+          <p>Source: www.keepbible.com</p>
+          <p>Our mission: equip every believer to rightly divide what God preserved in the King James Bible.</p>
+          <p>Subscribe. New lessons daily. https://www.youtube.com/@rightlydividingkjv</p>
+        </div>
+        <button type="button" class="copy" data-copy="#copy-wordpress" data-label="Copy WordPress">Copy WordPress</button>
+      </section>
+
+      <section class="block" id="newsletter">
+        <h2>Newsletter</h2>
+        <div class="body letter" id="copy-newsletter">
+          <p>Dear reader,</p>
+          <p>This week’s line is 2 Timothy 2:15. Read the King James text, then the 흠정역 한글성경전서. Both lines come from www.keepbible.com and from nowhere else.</p>
+          <p>KJV. Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.</p>
+          <p>흠정역. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.</p>
+          <p>The long lesson, the short, and the essay carry this same cut. Law stays on its side. Grace stays on its side.</p>
+          <p>New lessons daily: https://www.youtube.com/@rightlydividingkjv</p>
+          <p>Study hub: https://henrynkoh.github.io/rightlydividingkjv/index.html</p>
+        </div>
+        <button type="button" class="copy" data-copy="#copy-newsletter" data-label="Copy newsletter">Copy newsletter</button>
+      </section>
+
+      <section class="block" id="email">
+        <h2>Email</h2>
+        <p class="subject" id="copy-email">Subject: 2 Timothy 2:15, KJV then 흠정역
+
+Dear friend,
+
+Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
+
+흠정역 한글성경전서. 너는 진리의 말씀을 바르게 나누어 너 자신을 하나님께 인정받은 자로, 부끄러울 것이 없는 일꾼으로 나타내도록 연구하라.
+
+Both lines are from www.keepbible.com.
+
+Rightly Dividing the Word of Truth is a verse-by-verse King James exposition. 344 lessons. New lessons daily.
+
+Watch: https://www.youtube.com/@rightlydividingkjv
+Study hub: https://henrynkoh.github.io/rightlydividingkjv/index.html
+Notebook: https://notebook.google.com/notebook/017d2999-f6bc-482f-8dcc-f7697810f870
+
+#KJVBible #RightlyDividing #BibleStudy #KingJamesVersion</p>
+        <button type="button" class="copy" data-copy="#copy-email" data-label="Copy email">Copy email</button>
+      </section>
+
+      <section class="block" id="hubs">
+        <h2>Study hubs</h2>
+        <p class="intro">The same places linked from the desk.</p>
+        <div class="hubs">
+          <a href="https://www.youtube.com/@rightlydividingkjv">YouTube @rightlydividingkjv</a>
+          <a href="https://henrynkoh.github.io/rd/">The words, as written</a>
+          <a href="https://notebook.google.com/notebook/017d2999-f6bc-482f-8dcc-f7697810f870">Study notebook</a>
+          <a href="https://henrynkoh.github.io/rightlydividingkjv/activity.html">Daily activity</a>
+          <a href="https://rightlydividingkjv.blogspot.com/">Blogger</a>
+          <a href="https://henrynkoh.github.io/rightlydividingkjv/index.html">Study hub</a>
+          <a href="https://henrynkoh.github.io/rightlydividingkjv/master_hub.html">KJV master hub</a>
+          <a href="https://henrynkoh.github.io/rightlydividingkjv/dashboard.html">Mission control</a>
+          <a href="https://henrynkoh.github.io/rightlydividingkjv/">Pages</a>
+          <a href="https://www.keepbible.com/Bible">www.keepbible.com</a>
+        </div>
+      </section>
+      <p class="foot">Scripture on this guide is the King James text, then the 흠정역 한글성경전서, from www.keepbible.com alone. The desk does not post for you.</p>
+    </main>
+    <a class="github" href="https://github.com/henrynkoh/RDBrowser">GitHub</a>
+    <script src="guide.js"></script>
+  </body>
+</html>

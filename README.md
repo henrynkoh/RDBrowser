@@ -1,18 +1,33 @@
-# RD Browser
+# Rightly Dividing the Word of Truth
 
-Local desk for rdbrowser.com. The left page is a human browser. The right page is an agent swarm that sets one passage into YouTube long-form, YouTube short-form, a blog, an SNS set, a media kit, and a newsletter.
+Visual guide, with the manual, tutorial, quick start, and paste-ready posts: [henrynkoh.github.io/RDBrowser](https://henrynkoh.github.io/RDBrowser/)
 
-The desk is the study room for Rightly Dividing the Word of Truth (`@rightlydividingkjv`). Every Bible line is the King James text, then the 흠정역 한글성경전서, and the only Bible link is [www.keepbible.com](https://www.keepbible.com). The product is original. It uses the public working ideas of an agent browser — isolated task spaces, a human handoff before secrets, parallel tasks, and separate channel slots — and it does not copy another product’s site, name, or assets.
+Local desk for the King James study at [@rightlydividingkjv](https://www.youtube.com/@rightlydividingkjv). The left page is a human browser. The right page is an agent swarm that sets one passage into a long lesson, a short, a blog, an SNS set, a media kit, and a newsletter.
 
-## Run
+Every Bible line is the King James text, then the 흠정역 한글성경전서. The only Bible link is [www.keepbible.com](https://www.keepbible.com).
+
+## Quick start
 
 ```bash
+git clone https://github.com/henrynkoh/RDBrowser.git
+cd RDBrowser
 npm install
 npm test
 npm run dev
 ```
 
 Open http://127.0.0.1:5173
+
+Node.js 22 or newer. The longer walk is in [QUICKSTART.md](QUICKSTART.md).
+
+## Guide
+
+- [Manual](MANUAL.md)
+- [Tutorial](TUTORIAL.md)
+- [Quick start](QUICKSTART.md)
+- [Facebook](ads/facebook.md), [Instagram](ads/instagram.md), [Threads](ads/threads.md)
+- [Blogger](ads/blogger.md), [Naver](ads/naver.md), [Tistory](ads/tistory.md), [WordPress](ads/wordpress.md)
+- [Newsletter](ads/newsletter.md), [Email](ads/email.md)
 
 ## How the desk behaves
 
