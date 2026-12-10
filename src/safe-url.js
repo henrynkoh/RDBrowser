@@ -11,6 +11,19 @@ export function safeHttps(input) {
   return url.toString();
 }
 
+export function passageRequest(hash, search) {
+  const raw = typeof hash === "string" && hash.startsWith("#") ? hash.slice(1) : typeof hash === "string" ? hash : "";
+  let text = raw;
+  try {
+    text = decodeURIComponent(raw);
+  } catch {
+    text = raw;
+  }
+  if (/^rd:\/\//i.test(text.trim())) return text.trim();
+  const query = new URLSearchParams(typeof search === "string" ? search : "").get("address");
+  return query && query.trim() ? query.trim() : "";
+}
+
 export function findPassageByAddress(input, passages) {
   if (typeof input !== "string") return null;
   const match = input.trim().match(/^rd:\/\/([^/\s]+)\/(\d+)\/(\d+)/i);

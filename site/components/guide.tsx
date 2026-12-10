@@ -6,6 +6,7 @@ import { asset } from "@/lib/asset";
 import { FluidField } from "@/components/fluid-field";
 import {
   commands,
+  deskPassageUrl,
   hubs,
   lanes,
   nav,
@@ -365,7 +366,14 @@ export function Guide() {
                 <li key={title} className="rounded-2xl bg-surface p-4">
                   <p className="font-mono text-sm text-accent">0{index + 1}</p>
                   <h3 className="mt-1 text-xl font-semibold">{title}</h3>
-                  <p className="mt-1 text-muted">{body}</p>
+                  {title === "Open a passage" ? (
+                    <a href={deskPassageUrl} className="mt-1 block text-muted">
+                      Go to <span className="font-medium text-accent underline">http://127.0.0.1:5173</span> and read{" "}
+                      <span className="font-medium text-accent underline">2 Timothy 2:15</span>.
+                    </a>
+                  ) : (
+                    <p className="mt-1 text-muted">{body}</p>
+                  )}
                 </li>
               ))}
             </ol>

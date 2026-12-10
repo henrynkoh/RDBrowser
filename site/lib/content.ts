@@ -12,6 +12,8 @@ export const scripture = {
   ko: "모든 성경기록은 하나님의 영감에 의해 주어진 것으로 교리와 책망과 바로잡음과 의로 교육하기에 유익하니",
 };
 
+export const deskPassageUrl = "http://127.0.0.1:5173/#rd://2timothy/2/15";
+
 export const commands = `git clone https://github.com/henrynkoh/RDBrowser.git
 cd RDBrowser
 npm install

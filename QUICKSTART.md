@@ -19,7 +19,7 @@ npm test
 npm run dev
 ```
 
-Open http://127.0.0.1:5173
+Open [http://127.0.0.1:5173](http://127.0.0.1:5173/#rd://2timothy/2/15)
 
 ## Open a passage
 

@@ -3,7 +3,7 @@ import { AgentPane, HumanPane, VaultDialog } from "./panes.jsx";
 import { CHANNELS, PASSAGES, PROJECTS, channelLabel, passageById, patternById } from "./model.js";
 import { activity, createJob, resumeTask, steerJob, summarize, tickJob } from "./engine.js";
 import { DESK_KEY, loadDesk, loadVaultRecord, saveDesk, saveVaultRecord } from "./persist.js";
-import { findPassageByAddress, safeHttps } from "./safe-url.js";
+import { findPassageByAddress, passageRequest, safeHttps } from "./safe-url.js";
 import {
   createVault,
   hasChannel,
@@ -15,6 +15,29 @@ import {
 } from "./vault.js";
 
 const initialDesk = loadDesk();
+
+function openedPassage(desk, addressText) {
+  const found = findPassageByAddress(addressText, PASSAGES);
+  if (!found) return null;
+  const nextProject = PROJECTS.find((item) => item.passageId === found.id);
+  const projectId = nextProject?.id || desk.projectId;
+  const nextJob = desk.jobs.find((job) => job.projectId === projectId);
+  return {
+    desk: {
+      ...desk,
+      passageId: found.id,
+      projectId,
+      tab: "study",
+      webUrl: "",
+      activeJobId: nextJob?.id || null,
+    },
+    address: found.address,
+    focus: found.focus,
+  };
+}
+
+const requested = typeof window === "undefined" ? "" : passageRequest(window.location.hash, window.location.search);
+const opened = requested ? openedPassage(initialDesk, requested) : null;
 
 function locationOf(desk) {
   return {
@@ -28,8 +51,8 @@ function locationOf(desk) {
 }
 
 export default function App() {
-  const [desk, setDesk] = useState(initialDesk);
-  const [address, setAddress] = useState(passageById(initialDesk.passageId).address);
+  const [desk, setDesk] = useState(opened?.desk || initialDesk);
+  const [address, setAddress] = useState(opened?.address || passageById(initialDesk.passageId).address);
   const [history, setHistory] = useState({ past: [], future: [] });
   const [vaultOpen, setVaultOpen] = useState(false);
   const [vaultRecord, setVaultRecord] = useState(loadVaultRecord);
@@ -43,6 +66,25 @@ export default function App() {
   useEffect(() => {
     saveDesk(desk);
   }, [desk]);
+
+  useEffect(() => {
+    function showPassage(addressText) {
+      const next = openedPassage(deskRef.current, addressText);
+      if (!next) return;
+      setDesk(next.desk);
+      setAddress(next.address);
+      setNotice("");
+      window.requestAnimationFrame(() => {
+        document.getElementById(`v${next.focus}`)?.scrollIntoView({ block: "center" });
+      });
+    }
+    function onHash() {
+      showPassage(passageRequest(window.location.hash, window.location.search));
+    }
+    window.addEventListener("hashchange", onHash);
+    if (opened) showPassage(requested);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
 
   useEffect(() => {
     fetch("/api/bridges")
