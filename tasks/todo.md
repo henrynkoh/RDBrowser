@@ -15,5 +15,7 @@ Reading this as: a split-pane scripture desk for a teacher. Left page is a human
 - [x] Paste-ready posts for Facebook, Instagram, Threads, Blogger, Naver, Tistory, WordPress, newsletter, and email
 - [x] Visual GitHub Pages guide with a scrollable section list and a GitHub link
 
+- [x] Next.js and TypeScript guide with photographs, a scrolling section list, and a GitHub link
+
 ## Review
 RD Browser is a local desk for Rightly Dividing the Word of Truth. The left page is the human browser. The right page is a nine-agent swarm that turns one passage into long-form, short-form, a blog, an SNS set, a media kit, and a newsletter. Scripture on the desk is the KJV line, then the 흠정역 한글성경전서, linked only to www.keepbible.com. The magenta RD mark, the channel description, and the study hubs sit on the study page. Secrets are AES-GCM sealed in the browser. A publish step waits until a channel slot exists, and the secret value never enters a draft.

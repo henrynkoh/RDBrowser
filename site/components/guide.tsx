@@ -1,9 +1,9 @@
 "use client";
 
 import { GithubLogo, Moon, Sun, YoutubeLogo } from "@phosphor-icons/react";
-import { motion, useReducedMotion } from "motion/react";
 import { useEffect, useMemo, useState } from "react";
 import { asset } from "@/lib/asset";
+import { FluidField } from "@/components/fluid-field";
 import {
   commands,
   hubs,
@@ -51,8 +51,9 @@ function CopyButton({ text, label }: { text: string; label: string }) {
   );
 }
 
+const title = "Rightly Dividing the Word of Truth";
+
 export function Guide() {
-  const reduce = useReducedMotion();
   const [query, setQuery] = useState("");
   const [current, setCurrent] = useState("start");
   const [open, setOpen] = useState(false);
@@ -180,16 +181,34 @@ export function Guide() {
       </nav>
 
       <main className="md:ml-[272px]">
-        <section id="start" className="grid items-center gap-8 px-5 pt-6 pb-10 md:grid-cols-[1.15fr_0.85fr] md:px-10 md:pt-8">
-          <div>
-            <p className="text-sm font-medium text-accent">King James study</p>
+        <section id="start" className="relative grid items-center gap-8 overflow-hidden px-5 pt-6 pb-10 md:grid-cols-[1.15fr_0.85fr] md:px-10 md:pt-8">
+          <FluidField theme={theme} />
+          <div className="relative">
+            <p className="rise-1 text-sm font-medium text-accent">King James study</p>
             <h1 className="mt-3 max-w-[12em] text-4xl leading-[1.05] font-semibold tracking-tight md:text-5xl">
-              Rightly Dividing the Word of Truth
+              <span className="sr-only">{title}</span>
+              <span aria-hidden="true">
+                {title.split(" ").map((word, wordIndex) => {
+                  const start = title.split(" ").slice(0, wordIndex).join(" ").length + (wordIndex === 0 ? 0 : 1);
+                  return (
+                    <span key={`${word}-${wordIndex}`}>
+                      <span className="inline-block whitespace-nowrap">
+                        {word.split("").map((character, index) => (
+                          <span key={`${character}-${start + index}`} className="ch" style={{ animationDelay: `${(start + index) * 0.035}s` }}>
+                            {character}
+                          </span>
+                        ))}
+                      </span>
+                      {wordIndex < title.split(" ").length - 1 ? " " : null}
+                    </span>
+                  );
+                })}
+              </span>
             </h1>
-            <p className="mt-4 max-w-[38ch] text-lg text-muted">
+            <p className="rise-2 mt-4 max-w-[38ch] text-lg text-muted">
               Verse-by-verse King James lessons, with the 흠정역 on every line.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
+            <div className="rise-3 mt-6 flex flex-wrap gap-3">
               <a
                 href="#quickstart"
                 className="inline-flex min-h-12 items-center rounded-full bg-accent px-5 font-medium text-accent-ink active:scale-[0.98]"
@@ -205,12 +224,7 @@ export function Guide() {
               </a>
             </div>
           </div>
-          <motion.div
-            className="relative"
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 100, damping: 20 }}
-          >
+          <div className="photo-drift relative">
             <img
               src={asset("/hero-desk.jpg")}
               alt="Open book on a slate desk with a magenta ribbon"
@@ -225,7 +239,7 @@ export function Guide() {
               height={92}
               className="logo-float absolute bottom-4 left-4 h-[92px] w-[92px] rounded-full object-cover"
             />
-          </motion.div>
+          </div>
         </section>
 
         <section id="passage" className="bg-wash px-5 py-12 md:px-10">
